@@ -1,8 +1,8 @@
 class EmvUtils < Formula
   desc "EMV libraries and tools"
   homepage "https://github.com/openemv/emv-utils"
-  url "https://github.com/openemv/emv-utils/releases/download/0.3.1/emv-utils-0.3.1-src.tar.gz"
-  sha256 "11ec8deebeddd304cec258b1db8e29c27ebad3b26d613807e3be4cca3a3866dc"
+  url "https://github.com/openemv/emv-utils/releases/download/0.3.2/emv-utils-0.3.2-src.tar.gz"
+  sha256 "e832307a0c57994b54323abefc6c6f2d9101bde977db3cca5ab2983a568431ad"
   license all_of: ["LGPL-2.1-or-later", "GPL-3.0-or-later"]
   head "https://github.com/openemv/emv-utils.git", branch: "master"
 
